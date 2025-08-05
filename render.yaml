@@ -1,0 +1,4 @@
+services:
+  - name: aetheron-clipbot
+    env: python
+    buildCommand: pip install -r requirements.txt

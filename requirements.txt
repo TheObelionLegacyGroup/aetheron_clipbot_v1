@@ -1,0 +1,5 @@
+moviepy
+openai
+python-telegram-bot
+whisper
+Pillow
